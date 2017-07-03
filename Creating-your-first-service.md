@@ -54,15 +54,15 @@ class MyService extends Service {
 }
 ```
 
-Our service definition looks good, let's plug it into the router
-so we can use it in a route should we see fit:
+Our service definition looks good, let's plug it into the manager
+so we can use it in a component should we see fit:
 
 ```js
 /*
  * Let's also import the router this time so we can
  *  load our service.
  */
-import { router, Service } from 'leverage-js'
+import { manager, Component } from 'leverage-js'
 
 class MyService extends Service {
   constructor () {
@@ -78,17 +78,17 @@ class MyService extends Service {
 /*
  * Let's load a new instance of our service
  */
-router.service(new MyService())
+manager.service(new MyService())
 ```
 
 And that's it for our service! To see that it's working, let's
-take the route from [the previous tutorial](https://github.com/jakehamilton/leverage/wiki/Creating-your-first-route) and update it to use this new service:
+take the component from [the previous tutorial](https://github.com/jakehamilton/leverage/wiki/Creating-your-first-component) and update it to use this new service:
 
 ```js
 /*
  * Let's also import the base Route definition this time
  */
-import { router, Route, Service } from 'leverage-js'
+import { manager, Component, Service } from 'leverage-js'
 
 /*
  * We will also import the `http` plugin since our
@@ -108,10 +108,10 @@ class MyService extends Service {
 }
 
 /*
- * Here is the route from our last tutorial, but
+ * Here is the component from our last tutorial, but
  *  with a twist to let our service shine.
  */
-class MyRoute extends Route {
+class MyComponent extends Component {
   constructor () {
      super()
 
@@ -159,17 +159,17 @@ class MyRoute extends Route {
   }
 }
 
-router.service(new MyService())
+manager.service(new MyService())
 
 /*
  * Plugin our `http` plugin
  */
-router.plugin(http)
+manager.plugin(http)
 
 /*
  * Load our route
  */
-router.add(new MyRoute())
+router.add(new MyComponent())
 
 /*
  * Tell our `http` plugin to listen on a port
