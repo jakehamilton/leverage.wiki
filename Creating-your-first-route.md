@@ -129,4 +129,4 @@ http.listen(3000)
 
 Run that and head on over to [localhost:3000](http://localhost:3000) to see the result!
 
-Next: [Creating your first service](#)
+Next: [Creating your first service](https://github.com/jakehamilton/leverage/wiki/Creating-your-first-service)
