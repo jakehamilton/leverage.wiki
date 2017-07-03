@@ -6,7 +6,7 @@ Table Of Contents:
   - [General Concepts](https://github.com/jakehamilton/leverage/wiki/General-Concepts)
   - [Creating your first component](https://github.com/jakehamilton/leverage/wiki/Creating-your-first-component)
   - [Creating your first service](https://github.com/jakehamilton/leverage/wiki/Creating-your-first-service)
-  - Unfinished: [Creating your first middleware](#)
+  - [Creating your first middleware](https://github.com/jakehamilton/leverage/wiki/Creating-your-first-middleware)
   - Unfinished: [Creating your first plugin](#)
   - Unfinished: [Build an example application](#)
 + Advanced Documentation
