@@ -178,3 +178,5 @@ http.listen(3000)
 ```
 
 Head on over to [localhost:3000/1](http://localhost:3000/1) to see if it worked!
+
+Next: [Create your first middleware](https://github.com/jakehamilton/leverage/wiki/Creating-your-first-middleware)
