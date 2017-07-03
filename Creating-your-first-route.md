@@ -16,7 +16,7 @@ Now we can write our route:
 import { Route } from 'leverage-js'
 
 /*
- * We will also import our http plugin
+ * We will also import our `http` plugin
  */
 import http from 'leverage-plugin-http'
 
