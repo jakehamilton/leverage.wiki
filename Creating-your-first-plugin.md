@@ -60,5 +60,83 @@ class MyPlugin extends Plugin {
      */
     server.verb(component.__config__.http.type, component.__config__.http.method, component.http)
   }
+
+  /*
+   * We'll also add a method to start the server listening on a port
+   */
+  listen (port) {
+    server.listen(port)
+  }
 }
 ```
+
+To see our plugin working, we can load it into Leverage's manager and add a component!
+
+```js
+/*
+ * This time we will import the manager and base Component definition
+ */
+import { manager, server, Plugin, Component } from 'leverage-js'
+
+class MyPlugin extends Plugin {
+  constructor () {
+    super()
+
+    this.config = {
+      type: 'http',
+      identifier: 'path'
+    }
+  }
+
+  http (component) {
+    server.verb(component.__config__.http.type, component.__config__.http.method, component.http)
+  }
+
+  listen (port) {
+    server.listen(port)
+  }
+}
+
+/*
+ * We'll create a simple component
+ */
+class MyComponent extends Component {
+  constructor () {
+    super()
+  
+    this.config = {
+      type: 'http',
+      http: {
+        path: '/',
+        method: 'get'
+      }
+    }
+  }
+ 
+  http (request, response) {
+    response.send('Hello World')
+  }
+}
+
+/*
+ * Create an instance of our plugin
+ */
+const http = new MyPlugin()
+
+/*
+ * Now to load a new instance of our plugin into the manager
+ */
+manager.plugin(http)
+
+/*
+ * And load a new instance of our component
+ */
+manager.add(new MyComponent())
+
+/*
+ * Lastly, we start the plugin listening on a port
+ */
+http.listen(3000)
+```
+
+Start it up and head on over to [localhost:3000](http://localhost:3000) to see it working!
