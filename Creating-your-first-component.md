@@ -1,4 +1,4 @@
-Before you can create a route, you must have a plugin that supports the kind of route you are going to write. Here we will be making an HTTP route, so we will use the `leverage-plugin-http` plugin.
+Before you can create a component, you must have a plugin that supports the kind of component you are going to write. Here we will be making an HTTP component, so we will use the `leverage-plugin-http` plugin.
 
 Install Leverage and our plugin:
 
@@ -6,14 +6,14 @@ Install Leverage and our plugin:
 npm i -S leverage leverage-plugin-http
 ```
 
-Now we can write our route:
+Now we can write our component:
 
 ```js
 /*
- * Import the base route definition from Leverage. By
+ * Import the base component definition from Leverage. By
  *  extending this, we can create our own route.
  */
-import { Route } from 'leverage-js'
+import { Component } from 'leverage-js'
 
 /*
  * We will also import our `http` plugin
@@ -21,28 +21,28 @@ import { Route } from 'leverage-js'
 import http from 'leverage-plugin-http'
 
 /*
- * Extend the base route definition to create our own
- *  route.
+ * Extend the base component definition to create our own
+ *  component.
  */
-class MyRoute extends Route {
+class MyComponent extends Component {
   /*
-   * We must make a constructor to provision our route
+   * We must make a constructor to provision our component
    *  with its configuration.
    */
   constructor () {
      /*
-      * And we must call the base route definition's
+      * And we must call the base component definition's
       *  constructor.
       */
      super()
 
      /*
-      * We can now configure our route using the
+      * We can now configure our component using the
       *  `config` property.
       */
      this.config = {
        /*
-        * Set the type of the route. This can be either
+        * Set the type of the component. This can be either
         *  a string or an array of strings if you want
         *  to use this definition for multiple types.
         *  Here we are going to use the `http` type.
@@ -51,7 +51,7 @@ class MyRoute extends Route {
        
        /*
         * We can now configure options for the http
-        *  http plugin to use when this route is loaded.
+        *  http plugin to use when this component is loaded.
         */
        http: {
          /*
@@ -79,18 +79,18 @@ class MyRoute extends Route {
 }
 ```
 
-Now, if we want to actually use this route then we must tell
-Leverage's router about it and the plugin needed to handle this
+Now, if we want to actually use this component then we must tell
+Leverage's manager about it and the plugin needed to handle this
 kind of route. With only a few modifications to our code, this can
 be achieved:
 
 ```js
 /*
- * We now also import the `router` from Leverage
+ * We now also import the `manager` from Leverage
  */
-import { router, Route } from 'leverage-js'
+import { manager, Component } from 'leverage-js'
 
-class MyRoute extends Route {
+class MyComponent extends Component {
   constructor () {
      super()
 
@@ -109,16 +109,16 @@ class MyRoute extends Route {
 }
 
 /*
- * The first step is to configure our router to use
+ * The first step is to configure our manager to use
  *  our `http` plugin.
  */
-router.plugin(http)
+manager.plugin(http)
 
 /*
- * Next, we add a new instance of our route to the
- *  router.
+ * Next, we add a new instance of our component to the
+ *  manager.
  */
-router.add(new MyRoute())
+manager.add(new MyComponent())
 
 /*
  * Finally, we can tell our `http` plugin that it
