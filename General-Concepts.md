@@ -23,13 +23,13 @@ Leverage allows you to describe your server in terms of definitions.
 
 Here are the kinds of definitions that are available:
 
-+ Route
-    - A Route is some sort of endpoint on your server that allows you to react to requests made to you
++ Component
+    - A Component is some sort of endpoint on your server that allows you to react to requests made to you
     - Ex: An http endpoint (`/api/quote` for example)
     - Ex: A socket.io event name (`new-message` for example)
 
 + Service
-    - A Service is a module that can be accessed within a Route and can be shared between multiple routes
+    - A Service is a module that can be accessed within a Component and can be shared between multiple components
     - Ex: A state store
 
 + Middleware
