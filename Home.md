@@ -5,7 +5,7 @@ Table Of Contents:
 + Beginner Tutorials
   - [General Concepts](https://github.com/jakehamilton/leverage/wiki/General-Concepts)
   - [Creating your first route](https://github.com/jakehamilton/leverage/wiki/Creating-your-first-route)
-  - Unfinished: [Creating your first service](#)
+  - [Creating your first service](https://github.com/jakehamilton/leverage/wiki/Creating-your-first-service)
   - Unfinished: [Creating your first middleware](#)
   - Unfinished: [Creating your first plugin](#)
   - Unfinished: [Build an example application](#)
