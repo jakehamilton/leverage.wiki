@@ -38,7 +38,7 @@ class MyService extends Service {
     this.config = {
       /*
        * Here we will set the service's name to
-       *  be `store`. Any routes that use this
+       *  be `store`. Any components that use this
        *  service will reference it with
        *  `this.services.store`.
        */
@@ -59,7 +59,7 @@ so we can use it in a component should we see fit:
 
 ```js
 /*
- * Let's also import the router this time so we can
+ * Let's also import the manager this time so we can
  *  load our service.
  */
 import { manager, Component } from 'leverage-js'
@@ -86,13 +86,13 @@ take the component from [the previous tutorial](https://github.com/jakehamilton/
 
 ```js
 /*
- * Let's also import the base Route definition this time
+ * Let's also import the base Component definition this time
  */
 import { manager, Component, Service } from 'leverage-js'
 
 /*
  * We will also import the `http` plugin since our
- *  route needs it to be loaded.
+ *  component needs it to be loaded.
  */
 import http from 'leverage-plugin-http'
 
@@ -167,9 +167,9 @@ manager.service(new MyService())
 manager.plugin(http)
 
 /*
- * Load our route
+ * Load our component
  */
-router.add(new MyComponent())
+manager.add(new MyComponent())
 
 /*
  * Tell our `http` plugin to listen on a port
