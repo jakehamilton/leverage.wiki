@@ -104,9 +104,6 @@ class MyRoute extends Route {
   }
 
   http (request, response) {
-    /*
-     * Let's write "Hello World" to the response
-     */
     response.send('Hello World')
   }
 }
