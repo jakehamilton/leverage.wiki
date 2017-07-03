@@ -46,7 +46,9 @@ class MyPlugin extends Plugin {
        *  value in its components' configuration. Here we will
        *  use the component's path for the identifier.
        */
-      identifier: 'path'
+      http: {
+        identifier: 'path'
+      }
     }
   }
 
@@ -84,7 +86,9 @@ class MyPlugin extends Plugin {
 
     this.config = {
       type: 'http',
-      identifier: 'path'
+      http: {
+        identifier: 'path'
+      }
     }
   }
 
