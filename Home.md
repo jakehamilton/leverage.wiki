@@ -1,7 +1,7 @@
 <br>
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/jakehamilton/leverage/next/.md-assets/logo.png" width="120" height="120" alt="Leverage Logo">
+    <img src="https://raw.githubusercontent.com/jakehamilton/leverage/master/.md-assets/logo.png" width="120" height="120" alt="Leverage Logo">
 </p>
 
 <p align="center">
@@ -27,6 +27,6 @@ Leverage was created to allow any developer to create an application by using a 
 
 With these ideas in mind, let's take a look at the structure of Leverage:
 
-![Leverage General Architecture](https://raw.githubusercontent.com/jakehamilton/leverage/next/.md-assets/general-architecture.png)
+![Leverage General Architecture](https://raw.githubusercontent.com/jakehamilton/leverage/master/.md-assets/general-architecture.png)
 
 **NOTE:** _The above image is a simplification and ignores both Services and Middleware because they can be more complex and will be introduced later._
