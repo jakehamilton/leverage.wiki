@@ -31,7 +31,9 @@ With these ideas in mind, let's take a look at the structure of Leverage:
 
 **NOTE:** _The above image is a simplification and ignores both Services and Middleware because they can be more complex and will be introduced later._
 
-Let's work through general purposes of these three distinct concepts:
+Each one of these pieces is called a **Unit**. Units in Leverage are singular concepts that are meant to be composed together in order to form a full application.
+
+Let's work through the general purposes of these three units:
 
 ### Manager
 
