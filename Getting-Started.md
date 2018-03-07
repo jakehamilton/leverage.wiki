@@ -31,13 +31,13 @@ With these ideas in mind, let's take a look at the structure of Leverage:
 
 **NOTE:** _The above image is a simplification and ignores both Services and Middleware because they can be more complex and will be introduced later._
 
-Each one of these pieces is called a **Unit**. Units in Leverage are singular concepts that are meant to be composed together in order to form a full application.
-
-Let's work through the general purposes of these three units:
+Plugins and Components are kinds of **Units** in Leverage. A Leverage Unit is a small, single purpose object which is intended to be composed together with other Units in order to form a full application. In order to compose Units together, Leverage provides a Manager:
 
 ### Manager
 
 The Leverage Manager is provided in the `@leverage/core` package and will handle gluing the rest of your application together. Leverage's manager functions as the base of your application that we will then build on top of. All other pieces of your app will be handed off to the manager so that it can work its magic!
+
+Now let's talk briefly about the Plugin and Component Units:
 
 ### Plugin
 
