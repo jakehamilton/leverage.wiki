@@ -80,7 +80,7 @@ import HTTP from '@leverage/plugin-http';
 import { Manager } from '@leverage/core';
 import HTTP from '@leverage/plugin-http';
 
-/*===== NEW CODE =====*/
+/*====== NEW CODE ======*/
 const manager = new Manager();
 const http = new HTTP();
 ```
@@ -96,7 +96,7 @@ import HTTP from '@leverage/plugin-http';
 const manager = new Manager();
 const http = new HTTP();
 
-/*===== NEW CODE =====*/
+/*====== NEW CODE ======*/
 const component = {
   // Let the manager know that this object is a component
   is: 'component',
@@ -148,7 +148,7 @@ const component = {
   }
 };
 
-/*===== NEW CODE =====*/
+/*====== NEW CODE ======*/
 // `Manager.add` can be given any number of objects to add to our application
 manager.add(http, component);
 ```
@@ -180,7 +180,7 @@ const component = {
 
 manager.add(http, component);
 
-/*===== NEW CODE =====*/
+/*====== NEW CODE ======*/
 // Tell the HTTP server to start listening on a port
 http.listen(3000);
 ```
