@@ -186,3 +186,9 @@ http.listen(3000);
 ```
 
 Open up [localhost:3000](http://localhost:3000) in your browser to see the result!
+
+----------
+
+# Next Steps
+
+If you are ready to learn about Leverage's structures in depth, [start here](/other-page-in-progress).
