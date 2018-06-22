@@ -191,4 +191,4 @@ Open up [localhost:3000](http://localhost:3000) in your browser to see the resul
 
 # Next Steps
 
-If you are ready to learn about Leverage's structures in depth, [start here](/other-page-in-progress).
+If you are ready to learn about Leverage's structures in depth, [start here](https://github.com/jakehamilton/leverage/wiki/Leverage's-Manager).
