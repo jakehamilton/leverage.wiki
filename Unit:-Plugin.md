@@ -15,10 +15,9 @@ A valid plugin unit conforms to this interface:
 ```typescript
 interface PluginUnit {
   is: 'plugin';
+  type: string | string[];
   
-  config: {
-    type: string | string[];
-
+  config?: {
     dependencies?: {
       plugins?: string[];
       services?: string[];
