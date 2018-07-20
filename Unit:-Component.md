@@ -15,10 +15,9 @@ A valid component unit conforms to this interface:
 ```typescript
 interface ComponentUnit {
   is: 'component';
+  type: string | string[];
 
-  config: {
-    type: string | string[];
-
+  config?: {
     dependencies?: {
       plugins?: string[];
       services?: string[];
